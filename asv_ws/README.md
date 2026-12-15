@@ -1,4 +1,4 @@
-# ASV ARC Simulation (ROS 2 + Gazebo Sim)
+# ARC Simulation with ASV map (ROS 2 + Gazebo Sim)
 
 Target: **ROS 2 Jazzy + Gazebo Harmonic** (nama plugin `gz-sim-*` seperti world kamu).
 
