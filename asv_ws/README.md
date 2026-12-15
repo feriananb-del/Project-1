@@ -36,7 +36,7 @@ jalur centerline, titik lookahead, pusat gate, status state machine, model robot
 Edit `asv_sim/field.py` (posisi bola, box, jalur), lalu `python3 tools/make_world.py` dan build ulang.
 Tes offline tanpa Gazebo: `python3 tools/sim_check.py a`.
 
-## Batasan yang perlu kamu tahu
+## Batasan yang perlu diketahui
 - Lokalisasi memakai pose ground-truth dari Gazebo (`/odom_gt`). Kamera dipakai untuk centering
   gate, menjaga bola di sisi yang benar, dan mendeteksi/memotret box. Di robot nyata ganti dengan GPS+IMU.
 - Aturan sisi: lane A hijau di kanan arah jalan, merah di kiri. Lane B adalah cermin geometri lane A
